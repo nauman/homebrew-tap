@@ -5,21 +5,21 @@
 class Baari < Formula
   desc "baari — cross-repo agent coordination CLI"
   homepage "https://nauman.github.io/baari/"
-  version "0.27.2"
+  version "0.27.3"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/nauman/baari/releases/download/v0.27.2/baari_Darwin_x86_64.tar.gz"
-      sha256 "cee3f782e746d471776457b18f9450a2382d12ac30f0bab61731d1729d7db931"
+      url "https://github.com/nauman/baari/releases/download/v0.27.3/baari_Darwin_x86_64.tar.gz"
+      sha256 "a2d19d065b88985dfc94fe10dc5d87157045122ccd127fadbea77fb383edaf6a"
 
       define_method(:install) do
         bin.install "baari"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/nauman/baari/releases/download/v0.27.2/baari_Darwin_arm64.tar.gz"
-      sha256 "1e2518cf4cf0b6298e653b92c673185f34c6a4ce10c3cf26c77f0a80a9ed8c95"
+      url "https://github.com/nauman/baari/releases/download/v0.27.3/baari_Darwin_arm64.tar.gz"
+      sha256 "0c97bfbdb5d9c00004cc54df68eb8e968f4ef6655c3e482ef81092067eeb0d97"
 
       define_method(:install) do
         bin.install "baari"
@@ -29,15 +29,15 @@ class Baari < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/nauman/baari/releases/download/v0.27.2/baari_Linux_x86_64.tar.gz"
-      sha256 "adc963fa2520efab5384b8c7dbb6e57715868948d91e0711888c2b1969d035bb"
+      url "https://github.com/nauman/baari/releases/download/v0.27.3/baari_Linux_x86_64.tar.gz"
+      sha256 "7de1577ea08b6537388108a84e035b7feb0232a92e02da670011cf9035b1f626"
       define_method(:install) do
         bin.install "baari"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/nauman/baari/releases/download/v0.27.2/baari_Linux_arm64.tar.gz"
-      sha256 "ccc61e964170d9ecc8d1b95bd337377fbda3a938e067c2367151e859abf1e941"
+      url "https://github.com/nauman/baari/releases/download/v0.27.3/baari_Linux_arm64.tar.gz"
+      sha256 "fec6efd8523417a01ea25650ad17bd0e7bfd7f693f7206fd7a12cdff04e3a8b7"
       define_method(:install) do
         bin.install "baari"
       end
