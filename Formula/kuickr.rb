@@ -5,21 +5,21 @@
 class Kuickr < Formula
   desc "kuickr CLI — host your repo's docs on kuickr.co from the terminal"
   homepage "https://kuickr.co/cli"
-  version "0.40.2"
+  version "0.40.3"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/nauman/kuickr-cli-releases/releases/download/v0.40.2/kuickr_Darwin_x86_64.tar.gz"
-      sha256 "721474699bc4b4dfe1f7a62106ac13f0ca95219d3d937350e8430711983ae143"
+      url "https://github.com/nauman/kuickr-cli-releases/releases/download/v0.40.3/kuickr_Darwin_x86_64.tar.gz"
+      sha256 "5309d7f09ee07d26d039ed6c063025ef23a475283bea7047f4cccc76f71c8bd0"
 
       define_method(:install) do
         bin.install "kuickr"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/nauman/kuickr-cli-releases/releases/download/v0.40.2/kuickr_Darwin_arm64.tar.gz"
-      sha256 "ab14881a813e6944e5359c4db55b740b922959fdea1de6603342ee5d8a0d1bde"
+      url "https://github.com/nauman/kuickr-cli-releases/releases/download/v0.40.3/kuickr_Darwin_arm64.tar.gz"
+      sha256 "81e6202a4fefc5d124fd9262c6b795bbb9d10b44e3bc5206a304e55f5f4a3516"
 
       define_method(:install) do
         bin.install "kuickr"
@@ -29,15 +29,15 @@ class Kuickr < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/nauman/kuickr-cli-releases/releases/download/v0.40.2/kuickr_Linux_x86_64.tar.gz"
-      sha256 "196b5691d2ae92192838ab50820048a0962c8e9d0d2b8fb2da7c32b2ac4bb612"
+      url "https://github.com/nauman/kuickr-cli-releases/releases/download/v0.40.3/kuickr_Linux_x86_64.tar.gz"
+      sha256 "769437cbaf6e915f2cacd4b5482d1e0486d01128ce5fedbba2846d53100670e1"
       define_method(:install) do
         bin.install "kuickr"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/nauman/kuickr-cli-releases/releases/download/v0.40.2/kuickr_Linux_arm64.tar.gz"
-      sha256 "90f6e2fdfd46417e3459e4d14c80d9255af12f62abd97665abafa39f9a14804c"
+      url "https://github.com/nauman/kuickr-cli-releases/releases/download/v0.40.3/kuickr_Linux_arm64.tar.gz"
+      sha256 "e27fee3b2be672005dd0049960ddfb133c80d83beec068ffd893ba7f1140234d"
       define_method(:install) do
         bin.install "kuickr"
       end
