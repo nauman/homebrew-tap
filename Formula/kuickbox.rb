@@ -5,20 +5,20 @@
 class Kuickbox < Formula
   desc "KuickBox from the terminal: shared team inbox, mailboxes and replies"
   homepage "https://kuickbox.com/cli"
-  version "0.3.0"
+  version "0.4.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/nauman/kuickbox-cli-releases/releases/download/v0.3.0/kuickbox_Darwin_x86_64.tar.gz"
-      sha256 "abd13039464bfd7aba54275853d3b52ccf53c3b4adbaa1ff882008addbd22963"
+      url "https://github.com/nauman/kuickbox-cli-releases/releases/download/v0.4.0/kuickbox_Darwin_x86_64.tar.gz"
+      sha256 "158de49dd21e31ce6c15d8e797e8bdf2ef19e6f17085efa3e5a04476d8a07b4c"
 
       define_method(:install) do
         bin.install "kuickbox"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/nauman/kuickbox-cli-releases/releases/download/v0.3.0/kuickbox_Darwin_arm64.tar.gz"
-      sha256 "48b5abe30a8a24bf04225b33633e39624cfd00128c14e17ba5f3b75b76558f76"
+      url "https://github.com/nauman/kuickbox-cli-releases/releases/download/v0.4.0/kuickbox_Darwin_arm64.tar.gz"
+      sha256 "14352b24272399cc4bd69380728cb5628be587785c8096fdb0aed6a4b6a2ecdd"
 
       define_method(:install) do
         bin.install "kuickbox"
@@ -28,15 +28,15 @@ class Kuickbox < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/nauman/kuickbox-cli-releases/releases/download/v0.3.0/kuickbox_Linux_x86_64.tar.gz"
-      sha256 "90931f8b779b748a7e2ff405ab6e41de9591bccc1aca0e79ca9620549e2db39b"
+      url "https://github.com/nauman/kuickbox-cli-releases/releases/download/v0.4.0/kuickbox_Linux_x86_64.tar.gz"
+      sha256 "51a82febb2eec2cfb4d9a5af8a03d314ebb940e129fd1e9e234e1b91641f09f8"
       define_method(:install) do
         bin.install "kuickbox"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/nauman/kuickbox-cli-releases/releases/download/v0.3.0/kuickbox_Linux_arm64.tar.gz"
-      sha256 "c358c86e47c171ca3d349493c663269cd722fb9fc8d37a3e0904a835bbac85f6"
+      url "https://github.com/nauman/kuickbox-cli-releases/releases/download/v0.4.0/kuickbox_Linux_arm64.tar.gz"
+      sha256 "79eaba3b153ab0c11949c360bd0730ea829cb2cb674f1a75dee73826a4e4a3ad"
       define_method(:install) do
         bin.install "kuickbox"
       end
